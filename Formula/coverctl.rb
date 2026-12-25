@@ -3,20 +3,20 @@
 class Coverctl < Formula
   desc "Declarative, domain-aware coverage enforcement for any language"
   homepage "https://github.com/klarlabs-studio/coverctl"
-  version "1.20.0"
-  license "MIT"
+  version "1.21.0"
+  license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/klarlabs-studio/coverctl/releases/download/v#{version}/coverctl-darwin-arm64.tar.gz"
-      sha256 "6b5c146a15a697b5a5cab84f58b0e783de82878365eb8abfff624bb733b4e54e"
+      sha256 "1d07acb18f622f1004e6d5d3b871bccc38f67ec5fd461f4d982d95d7e78abeaf"
 
       def install
         bin.install "coverctl-darwin-arm64" => "coverctl"
       end
     else
       url "https://github.com/klarlabs-studio/coverctl/releases/download/v#{version}/coverctl-darwin-amd64.tar.gz"
-      sha256 "c1a2869eba57a59dfecb2ff5e80fc159fc9541c62936efe3cd09e1d13cb9c8c4"
+      sha256 "2e0f93b4440c0d6c200cee813df6d2e9a039a217c9d3111d474bd8d42ea52e0b"
 
       def install
         bin.install "coverctl-darwin-amd64" => "coverctl"
@@ -27,14 +27,14 @@ class Coverctl < Formula
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/klarlabs-studio/coverctl/releases/download/v#{version}/coverctl-linux-arm64.tar.gz"
-      sha256 "ba0c3ab6c580c8f477e9cf6e0cabb80f7bd56cb63e7f86ae008921cdcbc9e951"
+      sha256 "1ae49fb6d128da6895e705073cb8fd5666cf32a351d063785e8790298e7866e0"
 
       def install
         bin.install "coverctl-linux-arm64" => "coverctl"
       end
     else
       url "https://github.com/klarlabs-studio/coverctl/releases/download/v#{version}/coverctl-linux-amd64.tar.gz"
-      sha256 "256b62308a4b67730dd68a24a5c8bd552d815db21267e1ba78e912272000f5f7"
+      sha256 "fc0268a53ef8b5274968a143ed33fd3572f2f0d8b38a3845e76296c61d12af00"
 
       def install
         bin.install "coverctl-linux-amd64" => "coverctl"
